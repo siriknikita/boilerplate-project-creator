@@ -1,0 +1,43 @@
+import type { Metadata } from 'next'
+import { Inter } from 'next/font/google'
+import './globals.css'
+import { Providers } from './providers'
+
+const inter = Inter({ subsets: ['latin'] })
+
+export const metadata: Metadata = {
+  title: '{{projectName}}',
+  description: '{{description}}',
+  authors: [{ name: '{{authorName}}' }],
+  keywords: ['{{projectName}}', 'Next.js', 'React', 'TanStack'],
+  creator: '{{authorName}}',
+  publisher: '{{authorName}}',
+  robots: 'index, follow',
+  openGraph: {
+    title: '{{projectName}}',
+    description: '{{description}}',
+    type: 'website',
+    locale: 'en_US',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: '{{projectName}}',
+    description: '{{description}}',
+  },
+}
+
+export default function RootLayout({
+  children,
+}: {
+  children: React.ReactNode
+}) {
+  return (
+    <html lang="en">
+      <body className={inter.className}>
+        <Providers>
+          {children}
+        </Providers>
+      </body>
+    </html>
+  )
+} 

@@ -1,0 +1,92 @@
+version: '3.8'
+
+services:
+  {{packageName}}:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: runner
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - DATABASE_URL=${DATABASE_URL}
+      - NEXTAUTH_SECRET=${NEXTAUTH_SECRET}
+      - NEXTAUTH_URL=${NEXTAUTH_URL}
+    depends_on:
+      - postgres
+    restart: unless-stopped
+    networks:
+      - {{packageName}}-network
+
+  {{packageName}}-dev:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: deps
+    ports:
+      - "3000:3000"
+    volumes:
+      - .:/app
+      - /app/node_modules
+      - /app/.next
+    environment:
+      - NODE_ENV=development
+      - DATABASE_URL=${DATABASE_URL}
+      - NEXTAUTH_SECRET=${NEXTAUTH_SECRET}
+      - NEXTAUTH_URL=${NEXTAUTH_URL}
+    command: npm run dev
+    depends_on:
+      - postgres
+    networks:
+      - {{packageName}}-network
+
+  postgres:
+    image: postgres:15-alpine
+    environment:
+      - POSTGRES_DB={{packageName}}
+      - POSTGRES_USER=postgres
+      - POSTGRES_PASSWORD=password
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    networks:
+      - {{packageName}}-network
+
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    networks:
+      - {{packageName}}-network
+
+{{#if hasSonarQube}}
+  sonarqube:
+    image: sonarqube:community
+    ports:
+      - "9000:9000"
+    environment:
+      - SONAR_ES_BOOTSTRAP_CHECKS_DISABLE=true
+    volumes:
+      - sonarqube_data:/opt/sonarqube/data
+      - sonarqube_extensions:/opt/sonarqube/extensions
+      - sonarqube_logs:/opt/sonarqube/logs
+    networks:
+      - {{packageName}}-network
+{{/if}}
+
+volumes:
+  postgres_data:
+  redis_data:
+{{#if hasSonarQube}}
+  sonarqube_data:
+  sonarqube_extensions:
+  sonarqube_logs:
+{{/if}}
+
+networks:
+  {{packageName}}-network:
+    driver: bridge 

@@ -1,0 +1,246 @@
+# {{projectName}}
+
+{{description}}
+
+## 🚀 Features
+
+This project is built with modern technologies and best practices:
+
+- **Next.js 14** - React framework with App Router
+- **TanStack Query** - Powerful data fetching and caching
+- **TanStack Router** - Type-safe client-side routing
+- **TypeScript** - Type safety and better developer experience
+- **Tailwind CSS** - Utility-first CSS framework
+- **ESLint & Prettier** - Code quality and formatting
+- **Jest & Testing Library** - Testing framework
+- **Husky** - Git hooks for code quality
+
+{{#if hasDocker}}
+- **Docker** - Containerization for development and production
+{{/if}}
+
+{{#if hasSonarQube}}
+- **SonarQube** - Code quality and security analysis
+{{/if}}
+
+{{#if hasAuth}}
+- **Authentication** - NextAuth.js integration
+{{/if}}
+
+## 📋 Prerequisites
+
+- Node.js 18+ 
+- npm 8+ or yarn or pnpm
+{{#if hasDocker}}
+- Docker and Docker Compose
+{{/if}}
+
+## 🛠️ Installation
+
+1. **Clone the repository**
+   ```bash
+   git clone <your-repo-url>
+   cd {{projectName}}
+   ```
+
+2. **Install dependencies**
+   ```bash
+   npm install
+   # or
+   yarn install
+   # or
+   pnpm install
+   ```
+
+3. **Set up environment variables**
+   ```bash
+   cp .env.example .env.local
+   ```
+   
+   Edit `.env.local` with your configuration:
+   ```env
+   # Database
+   DATABASE_URL="your-database-url"
+   
+   # Authentication
+   NEXTAUTH_SECRET="your-secret"
+   NEXTAUTH_URL="http://localhost:3000"
+   
+   # API Keys
+   API_KEY="your-api-key"
+   ```
+
+4. **Start the development server**
+   ```bash
+   npm run dev
+   # or
+   yarn dev
+   # or
+   pnpm dev
+   ```
+
+5. **Open your browser**
+   
+   Navigate to [http://localhost:3000](http://localhost:3000)
+
+## 🏗️ Project Structure
+
+```
+{{projectName}}/
+├── app/                    # Next.js App Router
+│   ├── (auth)/            # Authentication routes
+│   ├── api/               # API routes
+│   ├── globals.css        # Global styles
+│   ├── layout.tsx         # Root layout
+│   └── page.tsx           # Home page
+├── components/            # Reusable components
+│   ├── ui/               # UI components
+│   └── forms/            # Form components
+├── lib/                  # Utility functions
+│   ├── api.ts           # API client
+│   ├── auth.ts          # Authentication utilities
+│   └── utils.ts         # General utilities
+├── hooks/               # Custom React hooks
+├── types/               # TypeScript type definitions
+├── styles/              # Additional styles
+└── public/              # Static assets
+```
+
+## 🧪 Testing
+
+Run the test suite:
+
+```bash
+# Run all tests
+npm test
+
+# Run tests in watch mode
+npm run test:watch
+
+# Run tests with coverage
+npm run test:coverage
+```
+
+## 📝 Code Quality
+
+```bash
+# Lint code
+npm run lint
+
+# Fix linting issues
+npm run lint:fix
+
+# Check TypeScript types
+npm run type-check
+
+# Format code
+npm run format
+
+# Check formatting
+npm run format:check
+```
+
+{{#if hasDocker}}
+## 🐳 Docker
+
+### Development
+
+```bash
+# Build and start development environment
+docker-compose up -d
+
+# View logs
+docker-compose logs -f
+
+# Stop containers
+docker-compose down
+```
+
+### Production
+
+```bash
+# Build production image
+docker build -t {{projectName}} .
+
+# Run production container
+docker run -p 3000:3000 {{projectName}}
+```
+{{/if}}
+
+{{#if hasSonarQube}}
+## 📊 SonarQube
+
+This project includes SonarQube integration for code quality analysis.
+
+### Running SonarQube Analysis
+
+```bash
+# Install SonarScanner
+npm install -g sonarqube-scanner
+
+# Run analysis
+sonar-scanner
+```
+
+### View Reports
+
+1. Start SonarQube server (if using Docker):
+   ```bash
+   docker-compose -f docker-compose.sonarqube.yml up -d
+   ```
+
+2. Open SonarQube at [http://localhost:9000](http://localhost:9000)
+
+3. Default credentials: `admin/admin`
+
+4. View your project's quality reports
+{{/if}}
+
+## 🚀 Deployment
+
+### Vercel (Recommended)
+
+1. Push your code to GitHub
+2. Connect your repository to Vercel
+3. Configure environment variables
+4. Deploy automatically
+
+### Other Platforms
+
+The project can be deployed to any platform that supports Next.js:
+
+- **Netlify** - Static site hosting
+- **Railway** - Full-stack platform
+- **DigitalOcean App Platform** - Managed platform
+- **AWS Amplify** - AWS hosting solution
+
+## 🤝 Contributing
+
+1. Fork the repository
+2. Create a feature branch (`git checkout -b feature/amazing-feature`)
+3. Commit your changes (`git commit -m 'Add amazing feature'`)
+4. Push to the branch (`git push origin feature/amazing-feature`)
+5. Open a Pull Request
+
+## 📄 License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+## 🆘 Support
+
+If you encounter any issues or have questions:
+
+1. Check the [documentation](docs/)
+2. Search [existing issues](../../issues)
+3. Create a [new issue](../../issues/new)
+
+## 🙏 Acknowledgments
+
+- [Next.js](https://nextjs.org/) - React framework
+- [TanStack](https://tanstack.com/) - React Query and Router
+- [Tailwind CSS](https://tailwindcss.com/) - CSS framework
+- [Vercel](https://vercel.com/) - Deployment platform
+
+---
+
+**Happy coding! 🚀** 
