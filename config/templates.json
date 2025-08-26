@@ -1,0 +1,250 @@
+{
+  "react-tanstack-next": {
+    "name": "React + TanStack + Next.js",
+    "description": "Full-stack React application with Next.js, TanStack Query, and TanStack Router",
+    "category": "frontend",
+    "tags": ["react", "nextjs", "tanstack", "typescript", "fullstack"],
+    "options": {
+      "docker": true,
+      "sonarqube": true,
+      "auth": true
+    },
+    "features": [
+      "Next.js 14 with App Router",
+      "TanStack Query for data fetching",
+      "TanStack Router for client-side routing",
+      "TypeScript support",
+      "Tailwind CSS for styling",
+      "ESLint and Prettier configuration",
+      "Husky for git hooks",
+      "Authentication with NextAuth.js",
+      "Docker setup with multi-stage builds",
+      "SonarQube integration",
+      "API routes with proper error handling",
+      "Database integration ready",
+      "Testing setup with Jest and React Testing Library"
+    ]
+  },
+  "react-tanstack-vite": {
+    "name": "React + TanStack + Vite",
+    "description": "React application with Vite, TanStack Query, and TanStack Router",
+    "category": "frontend",
+    "tags": ["react", "vite", "tanstack", "typescript"],
+    "options": {
+      "docker": true,
+      "sonarqube": true,
+      "auth": false
+    },
+    "features": [
+      "Vite for fast development",
+      "React 18 with latest features",
+      "TanStack Query for data fetching",
+      "TanStack Router for client-side routing",
+      "TypeScript support",
+      "Tailwind CSS for styling",
+      "ESLint and Prettier configuration",
+      "Husky for git hooks",
+      "Docker setup",
+      "SonarQube integration",
+      "Testing setup with Vitest"
+    ]
+  },
+  "node-express": {
+    "name": "Node.js Express Server",
+    "description": "Express.js server with authentication, error handling, and comprehensive setup",
+    "category": "backend",
+    "tags": ["nodejs", "express", "typescript", "authentication"],
+    "options": {
+      "docker": true,
+      "sonarqube": true,
+      "auth": true
+    },
+    "features": [
+      "Express.js with TypeScript",
+      "JWT authentication",
+      "Role-based access control (RBAC)",
+      "Request validation with Joi",
+      "Error handling middleware",
+      "Logging with Winston",
+      "Database integration (PostgreSQL/MongoDB)",
+      "API documentation with Swagger",
+      "Rate limiting",
+      "CORS configuration",
+      "Environment configuration",
+      "Testing with Jest",
+      "Docker setup",
+      "SonarQube integration"
+    ]
+  },
+  "node-fastify": {
+    "name": "Node.js Fastify Server",
+    "description": "Fastify server with TypeScript and comprehensive setup",
+    "category": "backend",
+    "tags": ["nodejs", "fastify", "typescript", "performance"],
+    "options": {
+      "docker": true,
+      "sonarqube": true,
+      "auth": true
+    },
+    "features": [
+      "Fastify with TypeScript",
+      "High-performance HTTP server",
+      "JWT authentication",
+      "Request validation with JSON Schema",
+      "Error handling",
+      "Logging with Pino",
+      "Database integration",
+      "API documentation with OpenAPI",
+      "Rate limiting",
+      "CORS configuration",
+      "Testing with Tap",
+      "Docker setup",
+      "SonarQube integration"
+    ]
+  },
+  "fullstack-next": {
+    "name": "Full-Stack Next.js",
+    "description": "Complete Next.js application with API routes and database setup",
+    "category": "fullstack",
+    "tags": ["nextjs", "fullstack", "typescript", "database"],
+    "options": {
+      "docker": true,
+      "sonarqube": true,
+      "auth": true
+    },
+    "features": [
+      "Next.js 14 with App Router",
+      "API routes for backend functionality",
+      "Database integration (Prisma ORM)",
+      "Authentication with NextAuth.js",
+      "TypeScript support",
+      "Tailwind CSS for styling",
+      "ESLint and Prettier",
+      "Testing setup",
+      "Docker setup",
+      "SonarQube integration",
+      "Environment configuration",
+      "Error handling",
+      "Logging and monitoring"
+    ]
+  },
+  "fullstack-remix": {
+    "name": "Full-Stack Remix",
+    "description": "Remix application with modern tooling and comprehensive setup",
+    "category": "fullstack",
+    "tags": ["remix", "fullstack", "typescript", "modern"],
+    "options": {
+      "docker": true,
+      "sonarqube": true,
+      "auth": true
+    },
+    "features": [
+      "Remix with TypeScript",
+      "Server-side rendering",
+      "Database integration",
+      "Authentication",
+      "Tailwind CSS",
+      "ESLint and Prettier",
+      "Testing setup",
+      "Docker setup",
+      "SonarQube integration",
+      "Error boundaries",
+      "Loading states",
+      "Form handling"
+    ]
+  },
+  "microservice-docker": {
+    "name": "Docker Microservice",
+    "description": "Docker-based microservice with health checks and monitoring",
+    "category": "microservice",
+    "tags": ["docker", "microservice", "nodejs", "monitoring"],
+    "options": {
+      "docker": true,
+      "sonarqube": true,
+      "auth": false
+    },
+    "features": [
+      "Node.js microservice",
+      "Docker containerization",
+      "Health check endpoints",
+      "Monitoring and metrics",
+      "Logging",
+      "Environment configuration",
+      "API documentation",
+      "Testing setup",
+      "CI/CD ready",
+      "SonarQube integration"
+    ]
+  },
+  "microservice-k8s": {
+    "name": "Kubernetes Microservice",
+    "description": "Kubernetes-ready microservice with deployment configurations",
+    "category": "microservice",
+    "tags": ["kubernetes", "microservice", "docker", "cloud"],
+    "options": {
+      "docker": true,
+      "sonarqube": true,
+      "auth": false
+    },
+    "features": [
+      "Node.js microservice",
+      "Docker containerization",
+      "Kubernetes deployment",
+      "Service configuration",
+      "Ingress setup",
+      "ConfigMaps and Secrets",
+      "Health checks",
+      "Monitoring",
+      "Logging",
+      "CI/CD pipeline",
+      "SonarQube integration"
+    ]
+  },
+  "library-typescript": {
+    "name": "TypeScript Library",
+    "description": "TypeScript library with comprehensive tooling and testing",
+    "category": "library",
+    "tags": ["typescript", "library", "npm", "testing"],
+    "options": {
+      "docker": false,
+      "sonarqube": true,
+      "auth": false
+    },
+    "features": [
+      "TypeScript library",
+      "ESLint and Prettier",
+      "Testing with Jest",
+      "Coverage reporting",
+      "NPM publishing setup",
+      "Documentation with TypeDoc",
+      "CI/CD pipeline",
+      "SonarQube integration",
+      "Bundle analysis",
+      "Version management"
+    ]
+  },
+  "api-gateway": {
+    "name": "API Gateway",
+    "description": "API Gateway with routing, authentication, and rate limiting",
+    "category": "backend",
+    "tags": ["api-gateway", "nodejs", "typescript", "microservices"],
+    "options": {
+      "docker": true,
+      "sonarqube": true,
+      "auth": true
+    },
+    "features": [
+      "API Gateway with Express/Fastify",
+      "Route proxying",
+      "Authentication middleware",
+      "Rate limiting",
+      "Request/Response transformation",
+      "Load balancing",
+      "Circuit breaker",
+      "Monitoring and metrics",
+      "Logging",
+      "Docker setup",
+      "SonarQube integration"
+    ]
+  }
+} 

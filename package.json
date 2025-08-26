@@ -1,0 +1,38 @@
+{
+  "name": "boilerplate-project-creator",
+  "version": "1.0.0",
+  "description": "This repo contains my Boilerplate project creator, which allows me to choose from different snippets of projects. This includes documentation, instructions, basic configuration, and other important technologies.",
+  "main": "index.js",
+  "bin": {
+    "boilerplate-project-creator": "index.js",
+    "bpc": "index.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/siriknikita/boilerplate-project-creator.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/siriknikita/boilerplate-project-creator/issues"
+  },
+  "homepage": "https://github.com/siriknikita/boilerplate-project-creator#readme",
+  "dependencies": {
+    "chalk": "^5.6.0",
+    "commander": "^14.0.0",
+    "fs-extra": "^11.3.1",
+    "inquirer": "^12.9.4",
+    "tailwindcss-animate": "^1.0.7"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
